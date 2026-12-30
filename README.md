@@ -10,6 +10,14 @@ I study Computer Science and Engineering on the Cyber Security Honours track at 
 
 I work mostly in **Python, C++ and SQL**. My current research explores how feature selection affects intrusion detection on the NSL-KDD dataset.
 
+## Tech stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | <img src="assets/languages.svg" width="280" alt="Python, C++, Java, JavaScript, HTML and CSS"> |
+| **Web & databases** | <img src="assets/backend.svg" width="280" alt="FastAPI, Next.js, PostgreSQL, Redis, MongoDB and MySQL"> |
+| **ML & development** | <img src="assets/tools.svg" width="280" alt="scikit-learn, Git, Docker, Linux, AWS and VS Code"> |
+
 ## Selected work
 
 | Project | What I worked on |
@@ -21,6 +29,12 @@ I work mostly in **Python, C++ and SQL**. My current research explores how featu
 | [MedPredict](https://github.com/shxvansh07/medpredict) | Combined symptom classification, prediction explanations and a hospital finder in a JavaFX app. |
 | [IEMPCOS MART](https://github.com/shxvansh07/iempcos-mart-feedback-system) | Built a feedback system for a local grocery store with QR forms, email alerts and weekly reports. |
 
+## GitHub activity
+
+<img src="assets/activity.gif" width="100%" alt="GitHub contribution calendar with an animated pixel shuttle highlighting active days">
+
+<sub>Public profile snapshot · <!--dates-->28 Dec 2025 – 29 Dec 2026<!--end--> · Brighter squares mark busier days.</sub>
+
 ## From the blog
 
 [200 users, one seat, one confirmed booking](https://shxvansh07.github.io/blog/one-seat.html) — how I used a queue to control traffic and database locks to protect a seat.
@@ -30,3 +44,10 @@ I work mostly in **Python, C++ and SQL**. My current research explores how featu
 I captain MIT Bengaluru’s table tennis team and have competed twice at the national level. I’ve also taught introductory quantum computing sessions at Quantus.
 
 <p align="center"><img src="assets/rally.gif" width="480" alt="A pixel-art table tennis rally"></p>
+
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shxvansh07&amp;style=flat-square&amp;color=57459e&amp;label=Profile+views" alt="Profile views">
+</p>
+
+<sub>Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a> · <a href="scripts/activity.py">Activity graphic source</a></sub>
