@@ -1,0 +1,38 @@
+name: Refresh profile activity
+on:
+  schedule:
+    - cron: '17 1 * * *' # 06:47 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer
+        run: python -m pip install Pillow==11.3.0
+      - name: Refresh public stats and animation
+        run: python scripts/activity.py
+      - name: Publish changes
+        run: |
+          git add -- README.md assets/activity.gif
+          if git diff --cached --quiet; then
+            echo "Activity is already current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh GitHub profile activity"
+          git push origin HEAD:main
