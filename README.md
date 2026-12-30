@@ -29,11 +29,19 @@ I work mostly in **Python, C++ and SQL**. My current research explores how featu
 | [MedPredict](https://github.com/shxvansh07/medpredict) | Combined symptom classification, prediction explanations and a hospital finder in a JavaFX app. |
 | [IEMPCOS MART](https://github.com/shxvansh07/iempcos-mart-feedback-system) | Built a feedback system for a local grocery store with QR forms, email alerts and weekly reports. |
 
+<details>
+<summary>Two more projects · desktop tools and language models</summary>
+
+- [Undo / Redo Text Editor](https://github.com/shxvansh07/Undo-Redo-Text-Editor) · A Tkinter editor with branching history and four interchangeable text buffers.
+- [AI Content Summarizer](https://github.com/shxvansh07/ai-content-summarizer) · A Streamlit app that turns articles and PDFs into structured briefs.
+
+</details>
+
 ## GitHub activity
 
 <img src="assets/activity.gif" width="100%" alt="GitHub contribution calendar with an animated pixel shuttle highlighting active days">
 
-<sub>Public profile snapshot · <!--dates-->28 Dec 2025 – 30 Dec 2026<!--end--> · Brighter squares mark busier days.</sub>
+<sub>[Daily refresh](https://github.com/shxvansh07/shxvansh07/actions/workflows/activity.yml) · <!--dates-->28 Dec 2025 – 30 Dec 2026<!--end--> · Brighter squares mark busier days.</sub>
 
 ## From the blog
 
@@ -44,7 +52,6 @@ I work mostly in **Python, C++ and SQL**. My current research explores how featu
 I captain MIT Bengaluru’s table tennis team and have competed twice at the national level. I’ve also taught introductory quantum computing sessions at Quantus.
 
 <p align="center"><img src="assets/rally.gif" width="480" alt="A pixel-art table tennis rally"></p>
-
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shxvansh07&amp;style=flat-square&amp;color=57459e&amp;label=Profile+views" alt="Profile views">
