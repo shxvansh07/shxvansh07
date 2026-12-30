@@ -37,6 +37,13 @@ I work mostly in **Python, C++ and SQL**. My current research explores how featu
 
 </details>
 
+## Problem solving
+
+| Profile | Solved | Breakdown | Updated (IST) |
+| :--- | ---: | :--- | :--- |
+| [<img src="assets/leetcode.svg" width="20" alt=""> LeetCode · ShX_malik](https://leetcode.com/u/ShX_malik/) | <!--leetcode--> **24** | 16 Easy · 8 Medium · 0 Hard | 30 Dec 2026 |
+| [<img src="assets/codeforces.svg" width="20" alt=""> Codeforces · shX_malik](https://codeforces.com/profile/shX_malik) | <!--codeforces--> **2** | 3 accepted submissions · Highest problem rating 2200 | 30 Dec 2026 |
+
 ## GitHub activity
 
 <img src="assets/activity.gif" width="100%" alt="GitHub contribution calendar with an animated pixel shuttle highlighting active days">
