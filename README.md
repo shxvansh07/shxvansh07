@@ -39,10 +39,10 @@ I work mostly in **Python, C++ and SQL**. My current research explores how featu
 
 ## Problem solving
 
-| Profile | Solved | Breakdown | Updated (IST) |
-| :--- | ---: | :--- | :--- |
-| [<img src="assets/leetcode.svg" width="20" alt=""> LeetCode · ShX_malik](https://leetcode.com/u/ShX_malik/) | <!--leetcode--> **24** | 16 Easy · 8 Medium · 0 Hard | 30 Dec 2026 |
-| [<img src="assets/codeforces.svg" width="20" alt=""> Codeforces · shX_malik](https://codeforces.com/profile/shX_malik) | <!--codeforces--> **2** | 3 accepted submissions · Highest problem rating 2200 | 30 Dec 2026 |
+<p align="center">
+  <a href="https://leetcode.com/u/ShX_malik/"><img src="assets/leetcode-stats.svg" width="360" alt="LeetCode · ShX_malik · Problems solved by difficulty"></a>
+  <a href="https://codeforces.com/profile/shX_malik"><img src="assets/codeforces-stats.svg" width="360" alt="Codeforces · shX_malik · Acceptance rate, solved problems and submissions"></a>
+</p>
 
 ## GitHub activity
 
