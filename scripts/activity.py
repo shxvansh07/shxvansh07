@@ -1,14 +1,20 @@
 """Run from repository root with Python 3 and Pillow to refresh the public activity snapshot."""
 from pathlib import Path
 from urllib.request import Request,urlopen
-import datetime as dt,json,re,random,math
+import datetime as dt,json,re,random,math,time
 from PIL import Image, ImageDraw,ImageFont
 
 def get(url):
-    with urlopen(Request(url,headers={'User-Agent':'shxvansh07-profile'}),timeout=30) as r:
-        return r.read().decode()
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url,headers={'User-Agent':'shxvansh07-profile','Accept-Language':'en-US'}),timeout=30) as r:
+                return r.read().decode()
+        except OSError:
+            if attempt==2:
+                raise
+            time.sleep(5*(attempt+1))
 
-def render(html,repos):
+def render(html,repo_count):
     cells=re.findall(r'data-date="([0-9-]+)" id="(contribution-day-component-\d+-\d+)" data-level="(\d)"',html)
     counts=dict(re.findall(r'for="(contribution-day-component-\d+-\d+)"[^>]*>(No|[\d,]+) contributions? on',html))
     assert len(cells)>=360 and all(k in counts for _,k,_ in cells)
@@ -16,14 +22,14 @@ def render(html,repos):
     start=days[0][0]
     tiles=[(32+17*((day-start).days//7),103+17*((day-start).days%7),l,v) for day,l,v in days]
     active=[p for p in tiles if p[3]]
-    assert active and len(repos)>0
+    assert isinstance(repo_count,int) and repo_count>0
     bg='#10132e';mint='#6af5cc';white='#fff4df';gold='#ffbb84';violet='#b7adff'
     im=Image.new('RGB',(960,300),bg);d=ImageDraw.Draw(im)
     def label(x,y,text,size,color):
         d.text((x,y),text,fill=color,font=ImageFont.load_default(size=size))
-    stats=[(sum(v for _,_,v in days),'Contributions'),(len(repos),'Public repositories'),(max(v for _,_,v in days),'Best day')]
+    stats=[(sum(v for _,_,v in days),'Contributions'),(repo_count,'Public repositories'),(max(v for _,_,v in days),'Best day')]
     for x,(v,name),color in zip((32,335,653),stats,(mint,white,gold)):
-        label(x,16,str(v),38,color);label(x+68,28,name,19,white)
+        label(x,16,str(v),38,color);label(x+max(68,int(d.textlength(str(v),font=ImageFont.load_default(size=38)))+12),28,name,19,white)
     d.line((32,68,926,68),'#363c60')
     for i in range((len(days)+6)//7):
         day=start+dt.timedelta(weeks=i)
@@ -58,4 +64,4 @@ def render(html,repos):
     print(stamp,stats)
 
 if __name__=='__main__':
-    render(get('https://github.com/users/shxvansh07/contributions'),json.loads(get('https://api.github.com/users/shxvansh07/repos?per_page=100')))
+    render(get('https://github.com/users/shxvansh07/contributions'),json.loads(get('https://api.github.com/users/shxvansh07'))['public_repos'])
