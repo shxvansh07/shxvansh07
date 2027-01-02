@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280" font-family="Arial, sans-serif">
-<title>LeetCode · 24 solved · Easy 16 · Medium 8 · Hard 0</title>
+<title>LeetCode · 25 solved · Easy 17 · Medium 8 · Hard 0</title>
 <defs><linearGradient id="bg" x2="1" y2="1">
 <stop stop-color="#1c263d"/><stop offset="1" stop-color="#0e1423"/></linearGradient></defs>
 <rect x="1" y="1" width="438" height="278" rx="20" fill="url(#bg)" stroke="#36425a"/>
@@ -8,13 +8,13 @@
 
 <text x="64" y="42" fill="#f3f7ff" font-size="23" font-weight="700" text-anchor="start">LeetCode</text>
 <text x="415" y="41" fill="#ffb64b" font-size="16" font-weight="700" text-anchor="end">ShX_malik</text>
-<circle cx="107" cy="148" r="60" fill="none" stroke="#40dbbb" stroke-width="13" transform="rotate(-90 107 148)" stroke-dasharray="247.3274 376.9911" stroke-dashoffset="0.0000"/>
-<circle cx="107" cy="148" r="60" fill="none" stroke="#ffb64b" stroke-width="13" transform="rotate(-90 107 148)" stroke-dasharray="121.6637 376.9911" stroke-dashoffset="-251.3274"/>
-<text x="107" y="153" fill="#f3f7ff" font-size="36" font-weight="700" text-anchor="middle">24</text>
+<circle cx="107" cy="148" r="60" fill="none" stroke="#40dbbb" stroke-width="13" transform="rotate(-90 107 148)" stroke-dasharray="252.3540 376.9911" stroke-dashoffset="0.0000"/>
+<circle cx="107" cy="148" r="60" fill="none" stroke="#ffb64b" stroke-width="13" transform="rotate(-90 107 148)" stroke-dasharray="116.6372 376.9911" stroke-dashoffset="-256.3540"/>
+<text x="107" y="153" fill="#f3f7ff" font-size="36" font-weight="700" text-anchor="middle">25</text>
 <text x="107" y="175" fill="#b2c1da" font-size="12" font-weight="700" text-anchor="middle">SOLVED</text>
 <circle cx="214" cy="108" r="5" fill="#40dbbb"/>
 <text x="230" y="114" fill="#b2c1da" font-size="17" font-weight="400" text-anchor="start">Easy</text>
-<text x="409" y="114" fill="#f3f7ff" font-size="21" font-weight="700" text-anchor="end">16</text>
+<text x="409" y="114" fill="#f3f7ff" font-size="21" font-weight="700" text-anchor="end">17</text>
 <circle cx="214" cy="148" r="5" fill="#ffb64b"/>
 <text x="230" y="154" fill="#b2c1da" font-size="17" font-weight="400" text-anchor="start">Medium</text>
 <text x="409" y="154" fill="#f3f7ff" font-size="21" font-weight="700" text-anchor="end">8</text>
@@ -22,5 +22,5 @@
 <text x="230" y="194" fill="#b2c1da" font-size="17" font-weight="400" text-anchor="start">Hard</text>
 <text x="409" y="194" fill="#f3f7ff" font-size="21" font-weight="700" text-anchor="end">0</text>
 <text x="24" y="260" fill="#ffb64b" font-size="15" font-weight="700" text-anchor="start">Problem difficulty</text>
-<text x="415" y="260" fill="#b2c1da" font-size="15" font-weight="400" text-anchor="end">01 Jan 2027</text>
+<text x="415" y="260" fill="#b2c1da" font-size="15" font-weight="400" text-anchor="end">02 Jan 2027</text>
 </svg>
