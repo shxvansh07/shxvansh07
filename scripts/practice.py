@@ -41,6 +41,7 @@ if __name__ == "__main__":
     today = datetime.now(timezone(timedelta(hours=5, minutes=30))).strftime("%d %b %Y")
     readme = Path("README.md")
     body = readme.read_text()
+    failed = []
     for source in (leetcode, codeforces):
         for attempt in range(3):
             try:
@@ -52,6 +53,7 @@ if __name__ == "__main__":
                 else:
                     time.sleep(4 * (attempt + 1))
         else:
+            failed.append(source.__name__)
             continue
         render(source.__name__, *stats, today)
 
@@ -63,3 +65,5 @@ if __name__ == "__main__":
         if changes != 1:
             raise ValueError(f"Expected one README card for {asset}")
     readme.write_text(body)
+    if failed:
+        raise SystemExit("Kept previous data for " + ", ".join(failed))

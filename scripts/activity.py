@@ -1,6 +1,7 @@
 """Run from repository root with Python 3 and Pillow to refresh the public activity snapshot."""
 from pathlib import Path
 from urllib.request import Request,urlopen
+import hashlib
 import datetime as dt,json,re,random,math,time
 from PIL import Image, ImageDraw,ImageFont
 
@@ -60,7 +61,10 @@ def render(html,repo_count):
     frames[0].save('assets/activity.gif',save_all=True,append_images=frames[1:],duration=80,loop=0,optimize=True)
     readme=Path('README.md')
     stamp=f'{start:%d %b %Y} – {days[-1][0]:%d %b %Y}'
-    readme.write_text(re.sub(r'<!--dates-->.*?<!--end-->',f'<!--dates-->{stamp}<!--end-->',readme.read_text()))
+    version = hashlib.sha256(Path('assets/activity.gif').read_bytes()).hexdigest()[:16]
+    body = re.sub(r'<!--dates-->.*?<!--end-->',f'<!--dates-->{stamp}<!--end-->',readme.read_text())
+    body = re.sub(r'assets/activity[.]gif(?:[?]v=[a-f0-9]+)?', f'assets/activity.gif?v={version}', body)
+    readme.write_text(body)
     print(stamp,stats)
 
 if __name__=='__main__':
