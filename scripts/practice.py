@@ -1,6 +1,9 @@
 """Refresh public practice stats independently, preserving previous cards on errors."""
 from datetime import datetime, timedelta, timezone
 import json
+import hashlib
+from pathlib import Path
+import re
 from cards import render
 import time
 from urllib.request import Request, urlopen
@@ -36,6 +39,8 @@ def codeforces():
 
 if __name__ == "__main__":
     today = datetime.now(timezone(timedelta(hours=5, minutes=30))).strftime("%d %b %Y")
+    readme = Path("README.md")
+    body = readme.read_text()
     for source in (leetcode, codeforces):
         for attempt in range(3):
             try:
@@ -49,3 +54,12 @@ if __name__ == "__main__":
         else:
             continue
         render(source.__name__, *stats, today)
+
+        asset = f"assets/{source.__name__}-stats.svg"
+        version = hashlib.sha256(Path(asset).read_bytes()).hexdigest()[:16]
+        url = f"https://raw.githubusercontent.com/shxvansh07/shxvansh07/main/{asset}?v={version}"
+        body, changes = re.subn(r'src="[^"]*' + re.escape(asset) + r'(?:[?][^"]*)?"',
+                                f'src="{url}"', body)
+        if changes != 1:
+            raise ValueError(f"Expected one README card for {asset}")
+    readme.write_text(body)

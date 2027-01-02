@@ -40,8 +40,8 @@ I work mostly in **Python, C++ and SQL**. My current research explores how featu
 ## Problem solving
 
 <p align="center">
-  <a href="https://leetcode.com/u/ShX_malik/"><img src="assets/leetcode-stats.svg" width="360" alt="LeetCode · ShX_malik · Problems solved by difficulty"></a>
-  <a href="https://codeforces.com/profile/shX_malik"><img src="assets/codeforces-stats.svg" width="360" alt="Codeforces · shX_malik · Acceptance rate, solved problems and submissions"></a>
+  <a href="https://leetcode.com/u/ShX_malik/"><img src="https://raw.githubusercontent.com/shxvansh07/shxvansh07/main/assets/leetcode-stats.svg?v=3c98cdd15d75d903" width="360" alt="LeetCode · ShX_malik · Problems solved by difficulty"></a>
+  <a href="https://codeforces.com/profile/shX_malik"><img src="https://raw.githubusercontent.com/shxvansh07/shxvansh07/main/assets/codeforces-stats.svg?v=223b5d146753ef02" width="360" alt="Codeforces · shX_malik · Acceptance rate, solved problems and submissions"></a>
 </p>
 
 ## GitHub activity
