@@ -46,7 +46,7 @@ I work mostly in **Python, C++ and SQL**. My current research explores how featu
 
 ## GitHub activity
 
-<img src="assets/activity.gif" width="100%" alt="GitHub contribution calendar with an animated pixel shuttle highlighting active days">
+<img src="assets/activity.gif?v=98bc5d0e7c9e3196" width="100%" alt="GitHub contribution calendar with an animated pixel shuttle highlighting active days">
 
 <sub>[Daily refresh](https://github.com/shxvansh07/shxvansh07/actions/workflows/activity.yml) · <!--dates-->28 Dec 2025 – 02 Jan 2027<!--end--> · Brighter squares mark busier days.</sub>
 
